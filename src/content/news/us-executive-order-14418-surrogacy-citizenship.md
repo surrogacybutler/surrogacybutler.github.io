@@ -9,17 +9,20 @@ sourceURL: https://www.federalregister.gov/documents/2026/08/11/2026-16403/conti
 category: 政策变化
 jurisdiction: 美国（联邦）
 legalStatus: 已生效
-summary: 2026 年 8 月 6 日签署、8 月 11 日刊载于《联邦公报》的第 14418
+summary: >-
+  2026 年 8 月 6 日签署、8 月 11 日刊载于《联邦公报》的第 14418
   号行政令，要求联邦机构在父母双方均非美国公民、且符合所列情形之一时，不签发或不承认相关公民身份文件；其中一类情形明确包括父母与在美国的妊娠载体达成商业交易以便分娩。9
-  月 2 日，马里兰州联邦地区法院初步禁止对一类已认证集体适用该令第 2(a) 至 (c) 款。
-keyTakeaway: 最高法院 6
-  月裁定确认的出生公民权规则没有被推翻，但新行政令与诉讼使证件办理出现不确定性：禁令保护的集体按生母身份界定，意见未讨论准父母在境外、由美国妊娠载体分娩的情形；签证与护照实务也在变化。签约与出行前，请移民律师与生殖法律师分别核对最新进展。
-reviewedDate: 2026-11-01
+  月 2 日马里兰州法院与 11 月 25 日华盛顿特区法院先后初步禁止对两类已认证集体适用该令第 2(a) 至 (c) 款，后者覆盖商业代孕情形。
+keyTakeaway: >-
+  最高法院 6
+  月裁定确认的出生公民权规则没有被推翻；两项初步禁令现已覆盖行政令所列的商业代孕情形，但禁令只是临时措施，政府预计将上诉，最终结果未定。签证与护照实务也在变化。签约与出行前，请移民律师与生殖法律师分别核对最新进展。
+reviewedDate: 2026-12-01
 published: true
 seoTitle: 第 14418 号行政令与代孕出生公民权：要点与法院禁令
 seoDescription: 整理 2026 年 8 月第 14418 号行政令对商业代孕情形的规定、9 月马里兰州法院初步禁令的范围与边界，以及对跨境家庭证件办理的实际影响。
 sources:
-  - title: Continuing to Protect the Meaning and Value of American Citizenship
+  - title: >-
+      Continuing to Protect the Meaning and Value of American Citizenship
       (Executive Order 14418)
     publisher: Federal Register
     url: https://www.federalregister.gov/documents/2026/08/11/2026-16403/continuing-to-protect-the-meaning-and-value-of-american-citizenship
@@ -32,11 +35,18 @@ sources:
     publisher: U.S. District Court for the District of Maryland
     url: https://www.law.georgetown.edu/icap/wp-content/uploads/sites/32/2026/09/CASA-v.-Trump-PI-Opinion-2026.pdf
     publishedDate: 2026-09-02
-  - title: "Protecting the Sanctity of U.S. Citizenship: A New Visa Restriction
-      Policy for Those Who Engage in or Facilitate Birth Tourism"
+  - title: >-
+      Protecting the Sanctity of U.S. Citizenship: A New Visa Restriction Policy
+      for Those Who Engage in or Facilitate Birth Tourism
     publisher: U.S. Department of State
     url: https://www.state.gov/releases/office-of-the-spokesman/2026/09/protecting-the-sanctity-of-u-s-citizenshipa-new-visa-restriction-policy-for-those-who-engage-in-or-facilitate-birth-tourism
     publishedDate: 2026-09-23
+  - title: >-
+      Federal Court Blocks New President Trump Birthright Citizenship Executive
+      Order
+    publisher: American Civil Liberties Union
+    url: https://www.aclu.org/press-releases/federal-court-blocks-new-trump-birthright-citizenship-executive-order
+    publishedDate: 2026-11-25
 ---
 ## 行政令说了什么
 
@@ -48,7 +58,11 @@ sources:
 
 2026 年 9 月 2 日，马里兰州联邦地区法院法官 Deborah L. Boardman 在 CASA, Inc. v. Trump 一案中发布初步禁令，禁止联邦机构对已认证集体适用第 14418 号行政令第 2(a) 至 (c) 款，包括上述商业交易条款；涉及美国领土的第 2(d) 款不在禁令范围内。法院认为，该令适用于该集体时“几乎肯定违宪”，因为最高法院刚刚确认该集体中的孩子出生即为公民。
 
-禁令保护的集体按生母身份界定：2025 年 2 月 19 日之后在美国出生、且生母在美国为非法居留、或仅为临时合法居留，而父亲非美国公民或绿卡持有人的孩子。意见没有讨论准父母身在境外、由美国妊娠载体分娩的情形，因此该禁令是否保护这类通过代孕出生的孩子，目前并不确定。禁令只是临时措施，不是最终判决，政府预计会提起上诉；截至 2026 年 10 月下旬的公开更新，禁令仍然有效。
+禁令保护的集体按生母身份界定：2025 年 2 月 19 日之后在美国出生、且生母在美国为非法居留、或仅为临时合法居留，而父亲非美国公民或绿卡持有人的孩子。意见没有讨论准父母身在境外、由美国妊娠载体分娩的情形，因此该禁令是否保护这类通过代孕出生的孩子，在 11 月 25 日第二项禁令发布前并不确定。禁令只是临时措施，不是最终判决；截至 2026 年 11 月底的公开更新，两项禁令均有效。
+
+## 11 月 25 日：华盛顿特区法院的第二项初步禁令
+
+2026 年 11 月 25 日，华盛顿特区联邦地区法院法官 Christopher R. Cooper 在 Nathan v. Trump 一案中认证了一个集体，并发布集体范围的初步禁令，禁止国土安全部、国务院与社会保障署对该集体成员适用第 14418 号行政令第 2(a) 至 (c) 款。集体包括 2026 年 8 月 6 日或之后在美国出生、无美国公民父母、且非经认可的外国外交官员子女的儿童；其中第 2(c) 款正是涉及商业代孕交易的条款。法院在 67 页意见中写道，总统不能为在美国出生并受其法律管辖的儿童创设新的出生公民权例外；法院同时拒绝了政府要求在上诉期间暂停禁令的请求。禁令只是临时措施，不是最终判决；政府预计将提起上诉。
 
 ## 对跨境家庭的实际提示
 
@@ -59,6 +73,6 @@ sources:
 
 ## 状态与边界
 
-第 14418 号行政令已经签署并刊载于《联邦公报》，各部门也已发布执行指引；但其第 2(a) 至 (c) 款对已认证集体的适用已被法院初步禁止，且禁令对境外准父母通过美国代孕出生的孩子的覆盖范围尚未明确。行政令的主张不等于法院的最终结论，诉讼结果与机构指引仍可能变化。
+第 14418 号行政令已经签署并刊载于《联邦公报》，各部门也已发布执行指引；但其第 2(a) 至 (c) 款对两个已认证集体的适用已被法院初步禁止——9 月马里兰州的禁令覆盖生母为非法居留或临时居留的情形，11 月华盛顿特区的禁令覆盖行政令新增的类别，包括商业代孕情形。禁令是临时措施，诉讼结果与机构指引仍可能变化。
 
-**最近核对：2026 年 11 月 1 日。** 本文依据行政令原文、法院禁令意见与国务院公开政策整理，不构成法律意见。具体个案请咨询移民或生殖法律师。
+**最近核对：2026 年 12 月 1 日。** 本文依据行政令原文、法院禁令意见与国务院公开政策整理，不构成法律意见。具体个案请咨询移民或生殖法律师。
